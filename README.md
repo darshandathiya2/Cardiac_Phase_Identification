@@ -15,3 +15,13 @@ The main contributions of this work are:
 - **Automatic cardiac phase identification:** Localization of end-diastolic (ED) and end-systolic (ES) frames using frame-wise changes in the predicted LV cavity area.
 
 - **Integrated segmentation and phase identification:** Anatomical segmentation and cardiac phase localization within a unified approach, without requiring a separate cardiac phase detection model.
+
+
+```markdown
+#### Repository Contents
+
+| Folder/File | Description |
+|---|---|
+| `nnUNetV2/` | nnU-Net v2 implementation and trained model files |
+| `scripts/` | Scripts for model training, inference, segmentation, and ED/ES identification |
+| `README.md` | Project documentation |
