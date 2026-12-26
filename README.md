@@ -4,14 +4,14 @@
 
 Accepted at **SPIE Medical Imaging 2027**
 
-### Overview
+#### Overview
 
 This repository provides the implementation of our work on automatic cardiac phase identification using video-level multi-structure segmentation in echocardiography.
 
 The main contributions of this work are:
 
-Video-level multi-structure segmentation: Simultaneous delineation of the left ventricular (LV) cavity, LV epicardium, and left atrium (LA) throughout echocardiographic sequences.
+- **Video-level multi-structure segmentation:** Simultaneous delineation of the left ventricular (LV) cavity, LV myocardium, and left atrium (LA) throughout echocardiographic sequences.
 
-Automatic cardiac phase identification: Localization of end-diastolic (ED) and end-systolic (ES) frames using frame-wise changes in the predicted LV cavity area.
+- **Automatic cardiac phase identification:** Localization of end-diastolic (ED) and end-systolic (ES) frames using frame-wise changes in the predicted LV cavity area.
 
-Integrated segmentation and phase identification: Anatomical segmentation and cardiac phase localization within a unified approach, without requiring a separate cardiac phase detection model.
+- **Integrated segmentation and phase identification:** Anatomical segmentation and cardiac phase localization within a unified approach, without requiring a separate cardiac phase detection model.
