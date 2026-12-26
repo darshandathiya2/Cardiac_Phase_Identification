@@ -25,3 +25,8 @@ The main contributions of this work are:
 | `scripts/` | Scripts for model training, inference, segmentation, and ED/ES identification |
 | `Results/` | Experimental results, evaluation metrics, and visualizations |
 | `README.md` | Project documentation |
+
+
+#### Proposed Framework
+
+![Proposed Framework](proposed_framework.png)
