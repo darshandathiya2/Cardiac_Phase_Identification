@@ -17,8 +17,7 @@ The main contributions of this work are:
 - **Integrated segmentation and phase identification:** Anatomical segmentation and cardiac phase localization within a unified approach, without requiring a separate cardiac phase detection model.
 
 
-```markdown
-## Repository Contents
+#### Repository Contents
 
 | Folder/File | Description |
 |---|---|
