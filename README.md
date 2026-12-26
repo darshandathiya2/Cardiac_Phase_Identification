@@ -29,4 +29,4 @@ The main contributions of this work are:
 
 #### Proposed Framework
 
-![Proposed Framework](proposed_framework.png)
+![Proposed Framework](Framework.png)
