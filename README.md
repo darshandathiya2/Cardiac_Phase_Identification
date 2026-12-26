@@ -1,4 +1,3 @@
 # Automatic Cardiac Phase Identification using Video-Level Multi-Structure Segmentation in Echocardiography
-Video-level multi-structure segmentation and automatic ED/ES identification in echocardiography.
 
-### Under Developement....
+This repository contains the implementation of an automated cardiac phase identification method based on video-level multi-structure segmentation of echocardiographic sequences. A 3D nnU-Net v2 model is used to simultaneously segment the left ventricular (LV) cavity, LV epicardium, and left atrium (LA) in 2-chamber (2CH) and 4-chamber (4CH) echocardiographic half-sequences. The predicted LV cavity masks are used to calculate frame-wise cavity areas, from which end-diastolic (ED) and end-systolic (ES) frames are automatically identified based on the maximum and minimum cavity areas, respectively.
