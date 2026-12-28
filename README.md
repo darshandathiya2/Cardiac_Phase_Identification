@@ -22,9 +22,8 @@ The main contributions of this work are:
 | Folder/File | Description |
 |:---|:---|
 | `nnUNetV2/` | nnU-Net v2 implementation and trained model files |
-| `scripts/` | Scripts for model training, inference, segmentation, and ED/ES identification |
+| `code/` | Code for model training, inference, segmentation, and ED/ES identification |
 | `Results/` | Experimental results, evaluation metrics, and visualizations |
-| `README.md` | Project documentation |
 
 
 ### Proposed Framework
