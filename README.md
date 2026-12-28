@@ -35,8 +35,6 @@ The main contributions of this work are:
 
 This study uses the **Cardiac Acquisitions for Multi-structure Ultrasound Segmentation (CAMUS) dataset**, a publicly available echocardiography dataset comprising clinical examinations from 500 patients. It includes apical two-chamber (2CH) and four-chamber (4CH) echocardiographic sequences, together with manual annotations of cardiac structures and corresponding clinical information. 
 
-<details>
-
 The original dataset is not included in this repository. It can be downloaded from the [official CAMUS website](https://camus.creatis.insa-lyon.fr/challenge/).
 
 **Reference**
@@ -45,7 +43,6 @@ Leclerc, S., Smistad, E., Pedrosa, J., et al. (2019). *Deep Learning for Segment
 
 [https://doi.org/10.1109/TMI.2019.2900516](https://doi.org/10.1109/TMI.2019.2900516)
 
-</details>
 
 
 
