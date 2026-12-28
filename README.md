@@ -33,13 +33,24 @@ The main contributions of this work are:
 
 ### Dataset
 
-This study uses the publicly available CAMUS dataset, comprising echocardiographic examinations from 500 patients.
+This study uses the **Cardiac Acquisitions for Multi-structure Ultrasound Segmentation (CAMUS) dataset**, a publicly available echocardiography dataset comprising clinical examinations from 500 patients. It includes apical two-chamber (2CH) and four-chamber (4CH) echocardiographic sequences, together with manual annotations of cardiac structures and corresponding clinical information. 
 
-- Views: Two-chamber (2CH) and four-chamber (4CH).
-- Sequences: Echocardiographic half-sequences for both views.
-- Annotated structures: LV cavity, LV epicardium, and left atrium (LA).
-- Reference cardiac phases: Ground-truth end-diastolic (ED) and end-systolic (ES) frames.
-- Data split: 400 patients for model development and 100 independent patients for testing.
-- Cross-validation: Five-fold patient-level cross-validation on the training set.
+The dataset is not included in this repository. 
 
-The annotations were used for multi-structure segmentation, while the reference ED and ES frames were used to evaluate automatic cardiac phase identification.
+<details>
+
+<summary>Dataset access and reference</summary>
+
+The original dataset is not included in this repository. It can be downloaded from the [official CAMUS website](https://camus.creatis.insa-lyon.fr/challenge/).
+
+**Reference**
+
+Leclerc, S., Smistad, E., Pedrosa, J., et al. (2019). *Deep Learning for Segmentation Using an Open Large-Scale Dataset in 2D Echocardiography*. IEEE Transactions on Medical Imaging, 38(9), 2198–2210.
+
+[https://doi.org/10.1109/TMI.2019.2900516](https://doi.org/10.1109/TMI.2019.2900516)
+
+</details>
+
+
+
+
