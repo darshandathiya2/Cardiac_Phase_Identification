@@ -36,6 +36,17 @@ This study uses the **Cardiac Acquisitions for Multi-structure Ultrasound Segmen
 
 The original dataset is not included in this repository. It can be downloaded from the [official CAMUS website](https://camus.creatis.insa-lyon.fr/challenge/).
 
+### Segmentation Workflow
+
+The following scripts describe the workflow for preparing the CAMUS dataset, training the nnU-Net v2 model, generating segmentation predictions, and evaluating the results.
+
+1.  `EDA.py`: Exploratory data analysis of the CAMUS dataset.
+2. `dataset_create.py`: Preparation of the dataset in form of nnU-Net v2.
+3. `nnunet_preprocessing.py`: Preprocessing using nnU-Net v2.
+4. `nnunet_training.py`: Training the 3D nnU-Net v2 model.
+5. `nnunet_predict.py`: Generation of segmentation predictions.
+6. `nnunet_evaluate.py`:** Evaluation of the predicted segmentations.
+
 ### Citation
 
 If you use this repository, please cite our work:
