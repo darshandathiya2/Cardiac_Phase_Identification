@@ -51,6 +51,20 @@ The following scripts describe the workflow for preparing the CAMUS dataset, tra
 
 The Jupyter notebook `ED_ES_Identification.ipynb` identifies the ED and ES frames from the predicted LV cavity segmentation masks using the maximum and minimum LV cavity areas, respectively. It evaluates automatic cardiac phase identification by reporting exact frame identification accuracy and the number of predictions within ±1 frame and beyond ±1 frame of the expert annotations. For cases with non-exact frame identification, it also calculates the L1 distance and mean pixel-wise L1 intensity difference between the predicted and expert-annotated ED/ES images across both 2CH and 4CH views.
 
+### Overall Performance
+
+**Table 1. Performance of automatic cardiac phase identification.** Exact frame identification accuracy and the number of predictions within ±1 frame and beyond ±1 frame of the expert annotations.
+
+| View | Frame | Exact Accuracy | Within ±1 frame | Beyond ±1 frame |
+|:---:|:---:|:---:|:---:|:---:|
+| 2CH | ED | 95.00% | 5 | 0 |
+|  | ES | 98.00% | 0 | 2 |
+| 4CH | ED | 85.00% | 13 | 2 |
+|  | ES | 96.00% | 0 | 4 |
+| **Overall** | **ED** | **90.00%** | **18** | **2** |
+| **Overall** | **ES** | **97.00%** | **0** | **6** |
+| **Overall** | **ED + ES** | **93.50%** | **18** | **8** |
+
 ### Citation
 
 If you use this repository, please cite our work:
