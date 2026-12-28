@@ -55,15 +55,45 @@ The Jupyter notebook `ED_ES_Identification.ipynb` identifies the ED and ES frame
 
 **Table 1. Performance of automatic cardiac phase identification.** Exact frame identification accuracy and the number of predictions within ±1 frame and beyond ±1 frame of the expert annotations.
 
-| View | Frame | Exact Accuracy | Within ±1 frame | Beyond ±1 frame |
-|:---:|:---:|:---:|:---:|:---:|
-| 2CH | ED | 95.00% | 5 | 0 |
-|  | ES | 98.00% | 0 | 2 |
-| 4CH | ED | 85.00% | 13 | 2 |
-|  | ES | 96.00% | 0 | 4 |
-| **Overall** | **ED** | **90.00%** | **18** | **2** |
-| **Overall** | **ES** | **97.00%** | **0** | **6** |
-| **Overall** | **ED + ES** | **93.50%** | **18** | **8** |
+<table>
+  <thead>
+    <tr>
+      <th>View</th>
+      <th>Frame</th>
+      <th>Exact Accuracy</th>
+      <th>Within ±1 frame</th>
+      <th>Beyond ±1 frame</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2" align="center" valign="middle">2CH</td>
+      <td>ED</td>
+      <td>95.00%</td>
+      <td>5</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>ES</td>
+      <td>98.00%</td>
+      <td>0</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td rowspan="2" align="center" valign="middle">4CH</td>
+      <td>ED</td>
+      <td>85.00%</td>
+      <td>13</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>ES</td>
+      <td>96.00%</td>
+      <td>0</td>
+      <td>4</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Citation
 
