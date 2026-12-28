@@ -24,6 +24,7 @@ The main contributions of this work are:
 | `nnUNetV2/` | nnU-Net v2 implementation and trained model files |
 | `code/` | Code for model training, inference, segmentation, and ED/ES identification |
 | `Results/` | Experimental results, evaluation metrics, and visualizations |
+| `ED_ES_Identification.ipynb` | Notebok for ED/ES frame identification and performance analysis. |
 
 
 ### Proposed Framework
