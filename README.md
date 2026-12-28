@@ -47,9 +47,10 @@ The following scripts describe the workflow for preparing the CAMUS dataset, tra
 5. `nnunet_predict.py`: Generation of segmentation predictions.
 6. `nnunet_evaluate.py`: Evaluation of the predicted segmentations.
 
-## ED/ES Identification
+### ED/ES Identification
 
-The following Jupyter notebook implements the identification of end-diastole (ED) and end-systole (ES) frames from the predicted LV cavity segmentation masks using the maximum and minimum LV cavity areas, respectively.
+The Jupyter notebook `ED_ES_Identification.ipynb` identifies the ED and ES frames from the predicted LV cavity segmentation masks using the maximum and minimum LV cavity areas, respectively. It evaluates automatic cardiac phase identification by reporting exact frame identification accuracy and the number of predictions within ±1 frame and beyond ±1 frame of the expert annotations. For cases with non-exact frame identification, it also calculates the L1 distance and mean pixel-wise L1 intensity difference between the predicted and expert-annotated ED/ES images across both 2CH and 4CH views.
+
 ### Citation
 
 If you use this repository, please cite our work:
