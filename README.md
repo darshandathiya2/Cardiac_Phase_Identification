@@ -48,7 +48,3 @@ If you use this repository, please cite our work:
   year      = {2027},
   note      = {Accepted}
 }
-
-
-
-
