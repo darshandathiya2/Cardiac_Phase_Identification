@@ -53,7 +53,7 @@ The Jupyter notebook `ED_ES_Identification.ipynb` identifies the ED and ES frame
 
 ### Overall Performance
 
-**Table 1. Performance of automatic cardiac phase identification.** Exact frame identification accuracy and the number of predictions within ±1 frame and beyond ±1 frame of the expert annotations.
+**Table 1. Performance of automatic cardiac phase identification on the independent test set.** Exact frame identification accuracy and the number of predictions within ±1 frame and beyond ±1 frame of the expert annotations across 2CH and 4CH views.
 
 <table>
   <thead>
