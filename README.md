@@ -38,7 +38,7 @@ The original dataset is not included in this repository. It can be downloaded fr
 
 ### Multi-structure Segmentation Workflow
 
-The following scripts describe the workflow for preparing the CAMUS dataset, training the nnU-Net v2 model, generating segmentation predictions, and evaluating the results.
+The following scripts describe the workflow for preparing the CAMUS dataset, training the nnU-Net v2 model, generating segmentation predictions, and evaluating the results. Before running the scripts, configure the standard nnU-Net v2 environment variables (`nnUNet_raw`, `nnUNet_preprocessed`, and `nnUNet_results`) to point to the corresponding directories on your system.
 
 1.  `EDA.py`: Exploratory data analysis of the CAMUS dataset.
 2. `dataset_create.py`: Preparation of the dataset in form of nnU-Net v2.
