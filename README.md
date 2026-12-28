@@ -29,7 +29,7 @@ The main contributions of this work are:
 
 ### Proposed Framework
 
-![Proposed Framework](Framework.png)
+![Proposed Framework](frameworkNew.png)
 
 ### Dataset
 
