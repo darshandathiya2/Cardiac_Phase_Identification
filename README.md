@@ -36,12 +36,18 @@ This study uses the **Cardiac Acquisitions for Multi-structure Ultrasound Segmen
 
 The original dataset is not included in this repository. It can be downloaded from the [official CAMUS website](https://camus.creatis.insa-lyon.fr/challenge/).
 
-**Reference**
+### Citation
 
-Leclerc, S., Smistad, E., Pedrosa, J., et al. (2019). *Deep Learning for Segmentation Using an Open Large-Scale Dataset in 2D Echocardiography*. IEEE Transactions on Medical Imaging, 38(9), 2198–2210.
+If you use this repository, please cite our work:
 
-[https://doi.org/10.1109/TMI.2019.2900516](https://doi.org/10.1109/TMI.2019.2900516)
-
+```bibtex
+@inproceedings{dathiya2027automatic,
+  author    = {Dathiya, Darshan and Mikaeilpour, Akram and Brunt, Keith and Namdar, Khashayar},
+  title     = {Automatic Cardiac Phase Identification using Video-Level Multi-Structure Segmentation in Echocardiography},
+  booktitle = {Proceedings of SPIE Medical Imaging 2027},
+  year      = {2027},
+  note      = {Accepted}
+}
 
 
 
